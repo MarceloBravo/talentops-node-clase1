@@ -1,0 +1,1 @@
+### Ejercicio: Crea un programa que tome argumentos desde la línea de comandos para realizar operaciones matemáticas. Por ejemplo: node calculadora.js sumar 5 3 debería mostrar 8.
